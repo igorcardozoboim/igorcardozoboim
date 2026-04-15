@@ -8,6 +8,7 @@ EMESCAM — Escola Superior de Ciências da Santa Casa de Misericórdia de Vitó
 
 [![Lattes](https://img.shields.io/badge/Lattes-1431901341885710-blue?style=flat-square)](http://lattes.cnpq.br/1431901341885710)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0008--9148--2557-green?style=flat-square)](https://orcid.org/0009-0008-9148-2557)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-igorcardozoboim-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/igorcardozoboim)
 
 </div>
 
@@ -100,6 +101,7 @@ tools        = ["Git", "Jupyter", "VS Code"]
 
 - 📧 [igor.boim@edu.emescam.br]
 - 📄 [Lattes CV](http://lattes.cnpq.br/1431901341885710)
+- 🔗 [LinkedIn](https://linkedin.com/in/igorcardozoboim)
 
 <!--
 **igorcardozoboim/igorcardozoboim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
